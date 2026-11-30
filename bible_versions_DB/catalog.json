@@ -20,7 +20,7 @@
     "version": "1.0"
   },
   {
-    "fileName": "HebDelitzsch12.db",
+    "fileName": "HebDelitzsch12_NT.db",
     "fullNameEn": "Delitzsch (2012)",
     "fullNameHe": "דליטש (2012)",
     "shortNameEn": "Delitzsch",
@@ -165,6 +165,26 @@
     "fullNameHe": "תרגום המלך ג'יימס החדש (NKJV)",
     "shortNameEn": "NKJV",
     "shortNameHe": "NKJV",
+    "language": "en",
+    "type": "NT",
+    "version": "1.0"
+  },
+  {
+    "fileName": "HaEdut_OT.db",
+    "fullNameEn": "HaEdut for teenagers",
+    "fullNameHe": "העדות לבני הנעורים",
+    "shortNameEn": "HaEdut",
+    "shortNameHe": "העדות",
+    "language": "en",
+    "type": "OT",
+    "version": "1.0"
+  },
+  {
+    "fileName": "HaEdut_NT.db",
+    "fullNameEn": "HaEdut for teenagers",
+    "fullNameHe": "העדות לבני הנעורים",
+    "shortNameEn": "HaEdut",
+    "shortNameHe": "העדות",
     "language": "en",
     "type": "NT",
     "version": "1.0"
