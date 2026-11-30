@@ -1,6 +1,6 @@
 [
   {
-    "fileName": "WLCot.db",
+    "fileName": "WLC_OT.db",
     "fullNameEn": "Leningrad Codex",
     "fullNameHe": "כתב יד לנינגרד",
     "shortNameEn": "WLC",
@@ -10,7 +10,7 @@
     "version": "1.0"
   },
   {
-    "fileName": "Mesorahot.db",
+    "fileName": "Mesorah_OT.db",
     "fullNameEn": "Masoretic (Mamreh Institute)",
     "fullNameHe": "נוסח המסורה (מכון ממרא)",
     "shortNameEn": "Mesorah",
@@ -40,7 +40,7 @@
     "version": "1.1"
   },
   {
-    "fileName": "HebMod.db",
+    "fileName": "HebMod_OT.db",
     "fullNameEn": "Modern Hebrew (Bible Society Israel)",
     "fullNameHe": "עברית בת־זמננו (החברה לכתבי הקודש)",
     "shortNameEn": "Modern Heb",
@@ -60,7 +60,7 @@
     "version": "1.0"
   },
   {
-    "fileName": "DanielHeb.db",
+    "fileName": "DanielHeb_OT.db",
     "fullNameEn": "Daniel in Hebrew (Gordon)",
     "fullNameHe": "ספר דניאל בעברית (גורדון)",
     "shortNameEn": "Daniel Heb",
@@ -70,7 +70,7 @@
     "version": "1.0"
   },
   {
-    "fileName": "EzraHeb.db",
+    "fileName": "EzraHeb_OT.db",
     "fullNameEn": "Ezra in Hebrew (Gordon)",
     "fullNameHe": "ספר עזרא בעברית (גורדון)",
     "shortNameEn": "Ezra Heb",
@@ -80,7 +80,7 @@
     "version": "1.0"
   },
   {
-    "fileName": "HebModNT.db",
+    "fileName": "HebMod_NT.db",
     "fullNameEn": "Modern Hebrew (Bible Society Israel)",
     "fullNameHe": "עברית מודרנית (החברה לכתבי הקודש)",
     "shortNameEn": "Modern Heb",
